@@ -10,3 +10,4 @@ if "banana" in frutas:
     print("A fruta 'banana' está presente na lista.")
 else:
     print("A fruta 'banana' não está presente na lista.")
+    
